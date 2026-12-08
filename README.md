@@ -29,7 +29,7 @@ After Microsoft sign-in, the launcher obtains Xbox Live and XSTS authorization. 
 ## Privacy and local data
 
 - **Sign-in.** Players enter their credentials on Microsoft's site. The launcher sends authentication requests directly to Microsoft, Xbox Live, and Minecraft Services.
-- **Session storage.** The launcher holds the Minecraft access token in memory and passes it to the local Java process through standard input. When OS-backed encryption is available on Windows, the launcher saves the Microsoft refresh token, account display name, and application client ID in an encrypted file on that device. **Cuenta → Cerrar sesión** clears the launcher's saved session.
+- **Session storage.** The launcher holds the Minecraft access token in memory and passes it to the local Java process through standard input. When OS-backed encryption is available on Windows, the launcher saves the Microsoft refresh token, Minecraft profile name, and application client ID in an encrypted file on that device. **Cuenta → Cerrar sesión** clears the launcher's saved session.
 - **Settings and diagnostics.** The launcher stores game settings and diagnostic logs locally. Settings include the game folder, Java path, memory allocation, and configured server address. The launcher redacts known session tokens in its diagnostic output. The game and installed mods may create separate logs and crash reports.
 - **Multiplayer.** When a player joins a server, the game connects to the configured server and uses Minecraft's multiplayer authentication.
 
